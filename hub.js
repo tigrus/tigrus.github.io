@@ -109,7 +109,7 @@ function start(replay=false){
  const d=state[page],n=d.level;
  if(replay||!d.round)d.round=newRound(page,n);
  save();
- stage.innerHTML='<section class="sheet '+page+'"><div class="topline"><h1>'+definitions[page][0]+'</h1><button id="choose">Уровень '+(n+1)+icon('drop')+'</button></div><div id="play"></div></section>';
+ stage.innerHTML='<section class="sheet '+page+'"><div class="topline"><h1>'+definitions[page][0]+'</h1><button id="choose">Уровень '+(n+1)+icon('drop')+'</button></div><div id="gameArea"></div></section>';
  $('#choose').onclick=choose;
  if(page==='pairs')pairs();else math();
 }
@@ -124,7 +124,7 @@ function choose(){
 $('.close').onclick=()=>modal.close();
 function pairs(){
  const r=state.pairs.round;
- $('#play').innerHTML='<p id="hint" role="status">Найди одинаковые картинки</p><div class="grid"></div><div class="summary"></div>';
+ $('#gameArea').innerHTML='<p id="hint" role="status">Найди одинаковые картинки</p><div class="grid"></div><div class="summary"></div>';
  const grid=$('.grid');
  const len=r.cards.length;
  grid.style.gridTemplateColumns='repeat('+(len===4?2:len===6?3:len===20?5:4)+',1fr)';
@@ -162,7 +162,7 @@ function pairs(){
 }
 function math(){
  const r=state.math.round,q=r.list[r.i];
- const holder=$('#play');
+ const holder=$('#gameArea');
  holder.innerHTML='<p id="hint" role="status">Выбери ответ</p><div class="formula"></div><div class="numbers"></div><div class="summary">Пример '+(r.i+1)+' из '+r.list.length+'</div>';
  $('.formula').textContent=q.expr+' = ';
  const result=document.createElement('b');result.textContent='?';$('.formula').append(result);
