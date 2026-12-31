@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#4abbff">
+<title>МяуИгры — играем и учимся</title>
+<link rel="icon" href="art/paw.svg">
+<link rel="preload" href="fonts/nunito.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="hub.css">
+<script defer src="hub.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="gold" x2=".22" y2="1"><stop stop-color="#fff47a"/><stop offset=".48" stop-color="#ffd427"/><stop offset="1" stop-color="#ff9e17"/></linearGradient>
+  <symbol id="paw" viewBox="0 0 40 40"><g fill="currentColor" stroke="none"><ellipse cx="6" cy="17" rx="4.4" ry="6" transform="rotate(-22 6 17)"/><ellipse cx="15" cy="9" rx="4.6" ry="6.4"/><ellipse cx="26" cy="9" rx="4.6" ry="6.4"/><ellipse cx="35" cy="17" rx="4.4" ry="6" transform="rotate(22 35 17)"/><path d="M9 26Q20 9 31 26C39 37 28 39 23 36Q20 35 17 36C9 40 2 35 9 26"/></g></symbol>
+  <symbol id="sound" viewBox="0 0 24 24"><path d="M2 9h4l5-5v16l-5-5H2z" fill="currentColor"/><path d="M15.5 8q4 4 0 8M19 5q7 7 0 14"/></symbol>
+  <symbol id="mute" viewBox="0 0 24 24"><path d="M2 9h4l5-5v16l-5-5H2z" fill="currentColor"/><path d="m16 9 6 6m0-6-6 6"/></symbol>
+  <symbol id="star" viewBox="0 0 44 44"><path d="M18 6Q22-1 26 6L30 14 39 15Q45 16 41 21L34 28 35 37Q36 43 30 40L22 36 14 40Q8 43 9 37L10 28 3 21Q-1 16 5 15L14 14Z" fill="#ff9519" stroke="#ff9519" stroke-width="2.5"/><path d="M19 6Q22 0 25 6L29.5 14 39 15Q44 16 40 20L33 27 34 35Q35 41 30 38L22 34 14 38Q9 41 10 35L11 27 4 20Q0 16 5 15L14.5 14Z" fill="url(#gold)" stroke="#ffdf4a" stroke-width="1"/><path d="M17 15l4-7M7 18l5-.5" stroke="#fff9bb" stroke-width="2.8"/></symbol>
+  <symbol id="spark" viewBox="0 0 28 34"><path fill="url(#gold)" stroke="#ffb823" stroke-width="1" d="M12 3Q14-2 16 3Q18 14 25 15Q29 17 25 19Q18 20 16 31Q14 36 12 31Q10 20 3 19Q-1 17 3 15Q10 14 12 3Z"/></symbol>
+  <symbol id="drop" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" stroke-width="3.4"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6" stroke-width="3"/></symbol>
+  <symbol id="again" viewBox="0 0 24 24"><path d="M4 10a8.4 8.4 0 1 1 1.5 7M4 4v6h6"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M5 4Q5 1 8 2L21 10Q23 12 21 14L8 22Q5 23 5 20Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="home" viewBox="0 0 24 24"><path d="M2 11 12 2l10 9M5 9v12h5v-7h4v7h5V9"/></symbol>
+</defs></svg>
+<header>
+ <a class="brand" href="#home" aria-label="МяуИгры, на главную"><img src="art/paw.svg" alt=""><span>Мяу</span><span>Игры</span></a>
+ <nav><a class="pill" href="#progress" id="stats"><img src="art/letters-12.webp" alt="">Мои успехи</a>
+ <a class="pill" href="#home" id="homeLink" hidden><svg><use href="#home"/></svg>Все игры</a>
+ <button class="pill" id="audio" aria-label="Звук"><svg><use href="#sound"/></svg></button></nav>
+</header>
+<main id="stage" tabindex="-1"></main>
+<dialog aria-labelledby="dialogTitle"><button class="close" aria-label="Закрыть"><svg><use href="#close"/></svg></button><div id="options"></div></dialog>
+</body></html>
